@@ -1,6 +1,6 @@
 # Three middles: numbers, strings and sound
 
-Open [the workshop](https://antonsoo.github.io/pyknon/halves.html).
+Open [the workshop](https://anthonymerx.github.io/pyknon/halves.html).
 The ancient numerical claim and the modern sound model have different domains.
 
 ## Try the actual work

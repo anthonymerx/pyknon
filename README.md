@@ -7,7 +7,7 @@ both to the nearest modern key and the interval vanishes. Pyknon makes that
 loss audible, visible and traceable to a source: Ptolemy's report of Archytas,
 with Greek and Latin pages from a 1682 edition.
 
-[Open the listening workbench](https://antonsoo.github.io/pyknon/?g=enharmonic&a=220&d=up#listen)
+[Open the listening workbench](https://anthonymerx.github.io/pyknon/?g=enharmonic&a=220&d=up#listen)
 · [PolyForm Noncommercial license](LICENSE)
 · [Source and model](docs/model.md)
 
@@ -39,7 +39,7 @@ rules and actual browser evidence.
 
 ## One bridge, four strings
 
-Open [**Helikon**](https://antonsoo.github.io/pyknon/helikon.html) from the root workshop, or serve `/pyknon/helikon.html` locally.
+Open [**Helikon**](https://anthonymerx.github.io/pyknon/helikon.html) from the root workshop, or serve `/pyknon/helikon.html` locally.
 The new room follows Ptolemy’s _Harmonics_ II.2. A square, two bisections and two
 intersecting lines give seven nonzero sounding segments with six different
 lengths: **12, 9, 8, 6, 4 and 3**. Select and hear seven named interval relations,
@@ -81,7 +81,7 @@ an ancient instrument’s timbre, practical tuning or physical performance.
 
 ## One shape, two musical alphabets
 
-The **[Musical signs desk](https://antonsoo.github.io/pyknon/notation.html#translation)** translates a short
+The **[Musical signs desk](https://anthonymerx.github.io/pyknon/notation.html#translation)** translates a short
 working line between Alypius’s vocal and instrumental notation. Its starting
 example copies two shapes and changes two notes. Replace either mark with a
 keyboard-operable palette while the printed paired lookup remains visible.
@@ -119,7 +119,7 @@ Decompress the HTML to open the complete independent reading. The app saves it d
 
 ## Divide a tone; keep the numerical premise
 
-Open **[Three middles](https://antonsoo.github.io/pyknon/halves.html)**.
+Open **[Three middles](https://anthonymerx.github.io/pyknon/halves.html)**.
 Seventeen lies halfway between sixteen and eighteen by addition, but
 **17/16 ≠ 18/17**. Compare equal frequency increments, equal ideal string-length
 increments and equal frequency ratios. The middle notes differ. Hear each
@@ -138,7 +138,7 @@ images, fonts, licenses, diagrams, current sound and native editable records.
 
 ## Keep the matches; change the tuning
 
-Open the **[two-vīṇā room](https://antonsoo.github.io/pyknon/vina.html?tuning=comma&tenth=215&position=2000&root=220&selected=2&sound=pair&reading=3&page=29#vn-bench)**, also reached through **Two vinas** in every room's navigation.
+Open the **[two-vīṇā room](https://anthonymerx.github.io/pyknon/vina.html?tuning=comma&tenth=215&position=2000&root=220&selected=2&sound=pair&reading=3&page=29#vn-bench)**, also reached through **Two vinas** in every room's navigation.
 
 In the two-vīṇā demonstration in _Nāṭyaśāstra_ 28, named notes meet after
 successive lowerings. Two notes receive two counts, two receive three, and
@@ -172,14 +172,14 @@ rooms belong to one integrity-checked offline edition.
 [Modern listening WAV](examples/two-vinas-modern-comparison.wav).
 Decompress the HTML to open the complete independent reading. The app saves it directly as HTML.
 
-The related [Grāma bench](https://antonsoo.github.io/grama/) teaches a different
+The related [Grāma bench](https://anthonymerx.github.io/grama/) teaches a different
 operation: changing the starting note or lowering Pa alone while the other
 six notes stay fixed. This room follows the longer two-instrument matching
 argument and its remaining numerical freedom.
 
 ## Read a surviving song
 
-Open the **[Seikilos song reader](https://antonsoo.github.io/pyknon/song.html?s=3&a=220&pace=150#reader)**.
+Open the **[Seikilos song reader](https://anthonymerx.github.io/pyknon/song.html?s=3&a=220&pace=150#reader)**.
 Its source, build and hosted verification are recorded separately in
 [the reading review](docs/seikilos-review.md).
 
@@ -209,7 +209,7 @@ The new **Six tones** room follows a numerical proof in the _Sectio canonis_,
 transmitted under Euclid's name. Six 9:8 tones reach 1223.460 cents. Six modern
 200-cent steps reach exactly 1200. The small difference is audible.
 
-[Open the listening lesson](https://antonsoo.github.io/pyknon/canon.html?n=6&a=220&sound=beat#canon).
+[Open the listening lesson](https://anthonymerx.github.io/pyknon/canon.html?n=6&a=220&sound=beat#canon).
 Select a step from zero to six. Both pitch routes, the enlarged detail,
 frequencies and original integer progression stay connected. Hear each pair
 successively, sound it together, climb both routes, or compare the beating
@@ -237,7 +237,7 @@ and [review record](docs/canon-review.md) describe the boundaries and evidence.
 
 ## Can you trust the string behind the ruler?
 
-The **[String trial](https://antonsoo.github.io/pyknon/trial.html)** reads Ptolemy’s
+The **[String trial](https://anthonymerx.github.io/pyknon/trial.html)** reads Ptolemy’s
 _Harmonics_ I.8. Before using a monochord’s divisions, he compares equal halves
 of its string, then two equal quarters. If the required agreement fails, move
 the examination to another part or another string.
@@ -278,7 +278,7 @@ model bridge-induced stretching, real gut manufacture or ancient performance.
 
 ## Six times, two rhythmic genera
 
-The new [rhythm room](https://antonsoo.github.io/pyknon/rhythm.html) lets a foot stay at six primary times while
+The new [rhythm room](https://anthonymerx.github.io/pyknon/rhythm.html) lets a foot stay at six primary times while
 you change its division from 3+3 to 2+4. The total stays fixed; its genus
 changes from equal/dactylic to double/iambic. Reverse the up/down assignments,
 or join the smaller attacks while preserving the defining division. Explore
@@ -309,7 +309,7 @@ The rhythm room's original [publication evidence](docs/rhythm-publication.md) id
 
 ## Test a story with four hanging weights
 
-The **[weighted strings room](https://antonsoo.github.io/pyknon/tension.html#weights)** reads Nicomachus's
+The **[weighted strings room](https://anthonymerx.github.io/pyknon/tension.html#weights)** reads Nicomachus's
 _Harmonic Manual_ 6 against a modern ideal string model. The account calls
 12 against 6 an octave, with string lengths held equal. The ideal model gives
 √2 as the frequency ratio: **600 cents, half of the claimed 1200-cent interval**.
@@ -347,7 +347,7 @@ uv run --python 3.12 --with numpy==2.4.4 python3 scripts/tension-wave-oracle.py 
 Requires Node.js 24 or later. Python 3 is used only for independent verification.
 
 ```bash
-git clone https://github.com/antonsoo/pyknon.git && cd pyknon
+git clone https://github.com/anthonymerx/pyknon.git && cd pyknon
 npm ci
 npm run dev
 ```
@@ -452,7 +452,7 @@ retain their separate evidence.
 
 ## Contributing and license
 
-New versions are released under the [PolyForm Noncommercial License 1.0.0](LICENSE). It is free for any noncommercial purpose, including personal study, teaching and research, and for use by charities, schools, universities, research organizations and government institutions. Commercial use needs written permission from Anthony Mercer (anthony@praviel.com). Versions up to commit [`0d27ede`](https://github.com/antonsoo/pyknon/tree/0d27ede) (2026-11-01) were released under the MIT License, and copies of those versions keep it.
+New versions are released under the [PolyForm Noncommercial License 1.0.0](LICENSE). It is free for any noncommercial purpose, including personal study, teaching and research, and for use by charities, schools, universities, research organizations and government institutions. Commercial use needs written permission from Anthony Mercer (anthony@praviel.com). Versions up to commit [`0d27ede`](https://github.com/anthonymerx/pyknon/tree/0d27ede) (2026-11-01) were released under the MIT License, and copies of those versions keep it.
 
 See [CONTRIBUTING.md](CONTRIBUTING.md). Changes to historical claims need a
 source; changes to audio need signal-level evidence. Code and original diagrams

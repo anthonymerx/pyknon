@@ -47,7 +47,7 @@ edition. Fast online navigations do not write into the verified edition cache.
 ## Actual evidence
 
 [Published-worker baseline](navigation-before.json) uses the clean source build
-from [`2027f7e52cad`](https://github.com/antonsoo/pyknon/tree/2027f7e52cadc0a52dafc74463cbd9fb8b40425d).
+from [`2027f7e52cad`](https://github.com/anthonymerx/pyknon/tree/2027f7e52cadc0a52dafc74463cbd9fb8b40425d).
 Both Chromium and Firefox failed to complete a native reload within the
 3.5-second diagnostic window when headers or the body were held, despite having
 the complete saved edition. A 503 displayed the error document. The diagnostic

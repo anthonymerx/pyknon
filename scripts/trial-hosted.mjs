@@ -12,7 +12,7 @@ assert(
 );
 assert(outName && previousDist, "Supply evidence directory and previous dist");
 const out = path.resolve(outName),
-  base = "https://antonsoo.github.io/pyknon/";
+  base = "https://anthonymerx.github.io/pyknon/";
 await mkdir(out, { recursive: true });
 const expected = JSON.parse(await readFile(inventoryName, "utf8"));
 const digest = (b) => createHash("sha256").update(b).digest("hex");

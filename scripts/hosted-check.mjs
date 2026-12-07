@@ -4,7 +4,7 @@ import { createHash } from "node:crypto";
 import { readFile, writeFile } from "node:fs/promises";
 import { chromium, firefox } from "playwright";
 
-const base = process.argv[2] ?? "https://antonsoo.github.io/pyknon/";
+const base = process.argv[2] ?? "https://anthonymerx.github.io/pyknon/";
 const output = process.argv[3] ?? "docs/hosted-review.json";
 const reference = await readFile("examples/enharmonic-220.html");
 const local = JSON.parse(await readFile("docs/browser-review.json", "utf8"));

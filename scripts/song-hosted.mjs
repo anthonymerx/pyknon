@@ -5,7 +5,7 @@ import { mkdir, readFile, writeFile } from "node:fs/promises";
 import path from "node:path";
 import { chromium, firefox } from "playwright";
 
-const base = process.argv[2] ?? "https://antonsoo.github.io/pyknon/";
+const base = process.argv[2] ?? "https://anthonymerx.github.io/pyknon/";
 const output = process.argv[3] ?? "/tmp/pyknon-hosted-song/review.json";
 const directory = path.dirname(output);
 await mkdir(directory, { recursive: true });
