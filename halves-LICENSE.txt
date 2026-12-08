@@ -1,4 +1,4 @@
-Required Notice: Copyright (c) 2026 Anthony Mercer (https://github.com/anthonymerx/pyknon)
+Required Notice: Copyright (c) 2026-2027 Anthony Mercer (https://github.com/anthonymerx/pyknon)
 
 # PolyForm Noncommercial License 1.0.0
 
