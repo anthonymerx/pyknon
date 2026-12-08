@@ -224,6 +224,7 @@ Save the selected sound as WAV, the numbers as CSV, or an illustrated HTML
 reading with all source pages and the Greek font embedded.
 
 [Saved illustrated reading](examples/canon-six-tones-reading.html) ·
+[Reopen these settings](https://anthonymerx.github.io/pyknon/canon.html?n=6&a=220&sound=beat&p=2&page=174#canon) ·
 [Ten-page printable PDF](examples/canon-six-tones-reading.pdf) ·
 [Beating pair](examples/canon-220-beating.wav) ·
 [Identical-tone control](examples/canon-220-control.wav).
@@ -456,6 +457,6 @@ New versions are released under the [PolyForm Noncommercial License 1.0.0](LICEN
 
 See [CONTRIBUTING.md](CONTRIBUTING.md). Changes to historical claims need a
 source; changes to audio need signal-level evidence. Code and original diagrams
-are PolyForm Noncommercial © 2026 Anthony Mercer. Museum photographs and their annotated
+are PolyForm Noncommercial © 2026-2027 Anthony Mercer. Museum photographs and their annotated
 presentations are CC BY-SA 4.0; public-domain scans and OFL fonts retain their
 notices. See [THIRD_PARTY.md](THIRD_PARTY.md).
