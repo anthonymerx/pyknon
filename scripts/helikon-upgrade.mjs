@@ -200,10 +200,15 @@ try {
             for (const item of pending.splice(0))
               if (!item.response.destroyed) send(item.response, item.name, item.bytes);
           try {
-            await waitUntil(async () => {
-              const reply = await inspect(current);
-              return reply?.edition === newEdition && reply.complete;
-            }, "new complete worker controls");
+            // Query the controller after the page observes the handoff. A message
+            // sent to the retiring worker can lose its reply during activation.
+            await current
+              .locator("#offline-status")
+              .filter({ hasText: /Ready offline.*ten rooms/ })
+              .waitFor();
+            const reply = await inspect(current);
+            assert.equal(reply?.edition, newEdition);
+            assert.equal(reply.complete, true);
           } catch (error) {
             const diagnostic = await current.evaluate(async () => {
               const registration = await navigator.serviceWorker.getRegistration();
@@ -228,10 +233,6 @@ try {
             );
             throw error;
           }
-          await current
-            .locator("#offline-status")
-            .filter({ hasText: /Ready offline.*ten rooms/ })
-            .waitFor();
           await old
             .locator("#offline-status")
             .filter({ hasText: /different edition/ })
