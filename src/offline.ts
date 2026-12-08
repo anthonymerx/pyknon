@@ -61,15 +61,18 @@ export async function offline(status: HTMLElement): Promise<void> {
   let registration: ServiceWorkerRegistration | undefined;
   let revision = 0;
   let verifiedCurrent = false;
+  let savedUpdate: ServiceWorker | undefined;
   let installFailed = false;
   const observedWorkers = new WeakSet<ServiceWorker>();
   const pending = () => {
     reload.hidden = true;
     status.textContent = installFailed
       ? "This edition could not be saved offline. Keep this tab open to continue reading."
-      : !registration || registration.installing || registration.waiting
-        ? "Saving this edition for offline reading…"
-        : "This edition is not saved offline. Keep this tab open to continue reading.";
+      : savedUpdate?.state === "installed" && registration?.waiting === savedUpdate
+        ? "All files for this edition are saved. Waiting for this tab to switch to the new offline edition."
+        : !registration || registration.installing || registration.waiting
+          ? "Saving this edition for offline reading…"
+          : "This edition is not saved offline. Keep this tab open to continue reading.";
   };
   const refresh = async () => {
     const currentRevision = ++revision;
@@ -122,11 +125,14 @@ export async function offline(status: HTMLElement): Promise<void> {
             reply?.edition === __PYKNON_EDITION__ &&
             reply.complete &&
             worker.state === "installed"
-          )
+          ) {
+            savedUpdate = worker;
+            if (!verifiedCurrent) pending();
             setTimeout(() => {
               if (worker.state === "installed")
                 worker.postMessage({ type: "PYKNON_ACTIVATE", edition: __PYKNON_EDITION__ });
             }, 100);
+          }
         });
       }
       if (worker.state === "redundant" && !activated) installFailed = true;

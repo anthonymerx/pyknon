@@ -200,12 +200,17 @@ try {
             for (const item of pending.splice(0))
               if (!item.response.destroyed) send(item.response, item.name, item.bytes);
           try {
-            // Query the controller after the page observes the handoff. A message
-            // sent to the retiring worker can lose its reply during activation.
-            await current
-              .locator("#offline-status")
+            const status = current.locator("#offline-status");
+            // Installation must finish within the normal deadline. An installed
+            // worker can then wait while the browser drains the old controller.
+            await status
+              .filter({ hasText: /All files for this edition are saved|Ready offline.*ten rooms/ })
+              .waitFor({ timeout: 30_000 });
+            // Chromium gives in-flight work up to five minutes after skipWaiting.
+            // A message sent to the retiring controller can lose its reply.
+            await status
               .filter({ hasText: /Ready offline.*ten rooms/ })
-              .waitFor();
+              .waitFor({ timeout: engine === "chromium" ? 330_000 : 30_000 });
             const reply = await inspect(current);
             assert.equal(reply?.edition, newEdition);
             assert.equal(reply.complete, true);
@@ -214,7 +219,6 @@ try {
               const registration = await navigator.serviceWorker.getRegistration();
               return {
                 status: document.getElementById("offline-status").textContent,
-                states: window.__workerStates,
                 controller: navigator.serviceWorker.controller?.state,
                 installing: registration?.installing?.state,
                 waiting: registration?.waiting?.state,
@@ -227,6 +231,7 @@ try {
                 ),
               };
             });
+            diagnostic.states = await old.evaluate(() => window.__workerStates);
             await writeFile(
               path.join(path.dirname(output), `${engine}-${mode}-failure.json`),
               JSON.stringify({ diagnostic, requests: requestLog }, null, 2),
