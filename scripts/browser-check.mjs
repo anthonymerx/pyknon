@@ -78,11 +78,14 @@ try {
         // remain in use. Record schedules; delay one resume to exercise cancellation.
         await context.addInitScript(() => {
           window.audioAudit = [];
-          window.delayResume = false;
           const nativeResume = AudioContext.prototype.resume;
           AudioContext.prototype.resume = async function () {
             await nativeResume.call(this);
-            if (window.delayResume) await new Promise((r) => setTimeout(r, 350));
+            if (window.holdNextResume) {
+              await new Promise((resolve) => {
+                window.releaseResume = resolve;
+              });
+            }
           };
           const nativeOscillator = AudioContext.prototype.createOscillator;
           AudioContext.prototype.createOscillator = function () {
@@ -152,15 +155,17 @@ try {
         assert(cancelled, "All eight scheduled oscillators cancelled");
         // Stop during a pending asynchronous resume must not schedule new tones.
         await page.evaluate(() => {
-          window.delayResume = true;
+          window.holdNextResume = true;
         });
         await page.locator('[data-play="ratios"]').click();
+        await page.waitForFunction(() => typeof window.releaseResume === "function");
         await page.locator("#stop").click();
-        await page.waitForTimeout(500);
-        assert.equal(await page.evaluate(() => window.audioAudit.length), 8);
         await page.evaluate(() => {
-          window.delayResume = false;
+          window.holdNextResume = false;
+          window.releaseResume();
+          delete window.releaseResume;
         });
+        assert.equal(await page.evaluate(() => window.audioAudit.length), 8);
         await page.locator('[data-play="close"]').click();
         // Real-time playback; a loaded machine renders it more slowly.
         await page.waitForFunction(
